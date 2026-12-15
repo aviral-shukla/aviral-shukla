@@ -20,7 +20,14 @@ I build AI that goes from idea to production: predictive models, generative AI a
 
 ## Tech I use
 
-`Python` `SQL` `pandas` `scikit-learn` `TensorFlow` `PyTorch` `LangChain` `OpenAI` `Claude` `n8n` `Make.com` `FastAPI` `Node.js` `React / Next.js` `AWS` `Firebase` `Power BI`
+| Area | Tools |
+|---|---|
+| **Machine learning** | `Python` `scikit-learn` `TensorFlow` `Keras` `PyTorch` `statsmodels` `NLTK` `OpenCV` `Gurobi` |
+| **Generative AI & agents** | `OpenAI API` `Claude` `Claude Code` `Claude Agent SDK` `MCP` `LangChain` `RAG` `Vector search` |
+| **Automation & integrations** | `n8n` `Make.com` `WhatsApp Business API` `Meta Graph API` `Twilio` `Salesforce` `GoHighLevel` `Stripe` |
+| **Data & analytics** | `SQL` `pandas` `NumPy` `Matplotlib` `Seaborn` `Power BI` `Jupyter` `ETL pipelines` |
+| **Web, apps & 3D** | `React` `Next.js` `Node.js` `FastAPI` `Flutter` `WordPress` `Shopify` `Three.js` `Matterport` |
+| **Cloud** | `AWS` `Firebase` |
 
 ## On this profile
 
